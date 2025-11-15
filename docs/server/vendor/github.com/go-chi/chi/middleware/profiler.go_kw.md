@@ -1,0 +1,16 @@
+# Keywords: profiler.go
+
+## Extracted Keywords
+
+### `MyService`
+- **Type**: function
+- **File**: [server/vendor/github.com/go-chi/chi/middleware/profiler.go](./profiler.go_docs.md)
+
+### `Profiler`
+- **Type**: function
+- **File**: [server/vendor/github.com/go-chi/chi/middleware/profiler.go](./profiler.go_docs.md)
+
+### `expVars`
+- **Type**: function
+- **File**: [server/vendor/github.com/go-chi/chi/middleware/profiler.go](./profiler.go_docs.md)
+

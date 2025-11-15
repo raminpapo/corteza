@@ -1,0 +1,96 @@
+# CONTRIBUTORS
+
+## File Metadata
+- **Path**: `server/vendor/github.com/golang/freetype/CONTRIBUTORS`
+- **Size**: 1,523 bytes
+- **Language**: text
+- **Lines**: 38
+
+## Source Code
+
+```text
+# This is the official list of people who can contribute
+# (and typically have contributed) code to the Freetype-Go repository.
+# The AUTHORS file lists the copyright holders; this file
+# lists people.  For example, Google employees are listed here
+# but not in AUTHORS, because Google holds the copyright.
+#
+# The submission process automatically checks to make sure
+# that people submitting code are listed in this file (by email address).
+#
+# Names should be added to this file only after verifying that
+# the individual or the individual's organization has agreed to
+# the appropriate Contributor License Agreement, found here:
+#
+#     http://code.google.com/legal/individual-cla-v1.0.html
+#     http://code.google.com/legal/corporate-cla-v1.0.html
+#
+# The agreement for individuals can be filled out on the web.
+#
+# When adding J Random Contributor's name to this file,
+# either J's name or J's organization's name should be
+# added to the AUTHORS file, depending on whether the
+# individual or corporate CLA was used.
+
+# Names should be added to this file like so:
+#     Name <email address>
+
+# Please keep the list sorted.
+
+Andrew Gerrand <adg@golang.org>
+Jeff R. Allen <jra@nella.org> <jeff.allen@gmail.com>
+Maksim Kochkin <maxxarts@gmail.com>
+Michael Fogleman <fogleman@gmail.com>
+Nigel Tao <nigeltao@golang.org>
+Rémy Oudompheng <oudomphe@phare.normalesup.org> <remyoudompheng@gmail.com>
+Rob Pike <r@golang.org>
+Roger Peppe <rogpeppe@gmail.com>
+Russ Cox <rsc@golang.org>
+Steven Edwards <steven@stephenwithav.com>
+
+```
+
+
+
+## Overview
+
+This is the official list of people who can contribute
+(and typically have contributed) code to the Freetype-Go repository.
+The AUTHORS file lists the copyright holders; this file
+lists people.  For example, Google employees are listed here
+but not in AUTHORS, because Google holds the copyright.
+
+The submission process automatically checks to make sure
+that people submitting code are listed in this file (by email address).
+
+Names should be added to this file only after verifying that
+the individual or the individual's organization has agreed to
+the appropriate Contributor License Agreement, found here:
+
+http://code.google.com/legal/individual-cla-v1.0.html
+http://code.google.com/legal/corporate-cla-v1.0.html
+
+The agreement for individuals can be filled out on the web.
+
+When adding J Random Contributor's name to this file,
+either J's name or J's organization's name should be
+added to the AUTHORS file, depending on whether the
+individual or corporate CLA was used.
+Names should be added to this file like so:
+Name <email address>
+Please keep the list sorted.
+
+This file contains 38 lines of text code.
+
+## Detailed Analysis
+
+No detailed analysis available.
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

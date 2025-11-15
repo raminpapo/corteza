@@ -1,0 +1,36 @@
+# Keywords: option.go
+
+## Extracted Keywords
+
+### `UnorderedMap`
+- **Type**: function
+- **File**: [server/vendor/github.com/goccy/go-json/option.go](./option.go_docs.md)
+
+### `DisableHTMLEscape`
+- **Type**: function
+- **File**: [server/vendor/github.com/goccy/go-json/option.go](./option.go_docs.md)
+
+### `DisableNormalizeUTF8`
+- **Type**: function
+- **File**: [server/vendor/github.com/goccy/go-json/option.go](./option.go_docs.md)
+
+### `Debug`
+- **Type**: function
+- **File**: [server/vendor/github.com/goccy/go-json/option.go](./option.go_docs.md)
+
+### `DebugWith`
+- **Type**: function
+- **File**: [server/vendor/github.com/goccy/go-json/option.go](./option.go_docs.md)
+
+### `DebugDOT`
+- **Type**: function
+- **File**: [server/vendor/github.com/goccy/go-json/option.go](./option.go_docs.md)
+
+### `Colorize`
+- **Type**: function
+- **File**: [server/vendor/github.com/goccy/go-json/option.go](./option.go_docs.md)
+
+### `DecodeFieldPriorityFirstWin`
+- **Type**: function
+- **File**: [server/vendor/github.com/goccy/go-json/option.go](./option.go_docs.md)
+

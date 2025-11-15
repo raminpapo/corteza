@@ -1,0 +1,151 @@
+# faIcons.js
+
+## File Metadata
+- **Path**: `client/web/reporter/src/components/faIcons.js`
+- **Size**: 1,681 bytes
+- **Language**: javascript
+- **Lines**: 117
+
+## Source Code
+
+```javascript
+import { library } from '@fortawesome/fontawesome-svg-core'
+import {
+  faCheck,
+  faTimes,
+  faHome,
+  faSave,
+  faKeyboard,
+  faMouse,
+  faCog,
+  faChevronLeft,
+  faChevronRight,
+  faChevronDown,
+  faGripHorizontal,
+  faUserCog,
+  faExclamationTriangle,
+  faSearchPlus,
+  faSearchMinus,
+  faSearch,
+  faPlus,
+  faThumbtack,
+  faPen,
+  faCogs,
+  faRemoveFormat,
+  faBold,
+  faItalic,
+  faUnderline,
+  faStrikethrough,
+  faQuoteRight,
+  faCode,
+  faParagraph,
+  faListOl,
+  faListUl,
+  faTasks,
+  faAlignLeft,
+  faAlignRight,
+  faAlignCenter,
+  faAlignJustify,
+  faAngleRight,
+  faAngleLeft,
+  faAngleDoubleLeft,
+  faLink,
+  faBars,
+  faAngleUp,
+  faAngleDown,
+  faFilter,
+  faGripVertical,
+  faEyeSlash,
+  faQuestion,
+  faEllipsisV,
+  faTools,
+  faClone,
+} from '@fortawesome/free-solid-svg-icons'
+
+import {
+  faEye,
+  faEdit,
+  faTrashAlt,
+  faQuestionCircle,
+  faUser,
+} from '@fortawesome/free-regular-svg-icons'
+
+library.add(
+  faEdit,
+  faEye,
+  faTrashAlt,
+  faCheck,
+  faTimes,
+  faHome,
+  faSave,
+  faKeyboard,
+  faMouse,
+  faCog,
+  faChevronLeft,
+  faChevronRight,
+  faGripHorizontal,
+  faUserCog,
+  faChevronDown,
+  faExclamationTriangle,
+  faQuestionCircle,
+  faSearchPlus,
+  faSearchMinus,
+  faSearch,
+  faPlus,
+  faUser,
+  faThumbtack,
+  faPen,
+  faCogs,
+  faRemoveFormat,
+  faBold,
+  faItalic,
+  faUnderline,
+  faStrikethrough,
+  faQuoteRight,
+  faCode,
+  faParagraph,
+  faListOl,
+  faListUl,
+  faTasks,
+  faAlignLeft,
+  faAlignRight,
+  faAlignCenter,
+  faAlignJustify,
+  faLink,
+  faBars,
+  faAngleUp,
+  faAngleDown,
+  faFilter,
+  faAngleRight,
+  faAngleLeft,
+  faAngleDoubleLeft,
+  faGripVertical,
+  faEyeSlash,
+  faQuestion,
+  faEllipsisV,
+  faTools,
+  faClone,
+)
+
+```
+
+
+
+## Overview
+
+This is a javascript file.
+
+This file contains 117 lines of javascript code.
+
+## Detailed Analysis
+
+No detailed analysis available.
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

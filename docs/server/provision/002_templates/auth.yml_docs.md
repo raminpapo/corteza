@@ -1,0 +1,105 @@
+# auth.yml
+
+## File Metadata
+- **Path**: `server/provision/002_templates/auth.yml`
+- **Size**: 2,463 bytes
+- **Language**: yaml
+- **Lines**: 71
+
+## Source Code
+
+```yaml
+templates:
+  auth_email_password_reset_subject:
+    type: text/plain
+    meta:
+      short: Password reset subject
+    template: Reset your password
+
+  auth_email_password_reset_content:
+    type: text/html
+    meta:
+      short: Password reset content
+    template: |-
+      {{template "email_general_header" .}}
+        <h2 style="color: #568ba2;text-align: center;">Reset your password</h2>
+        <p>Hello,</p>
+        <p>Follow <a href="{{ .URL }}" style="color:#568ba2;">this link</a> and reset your password.</p>
+        <p>You will be logged-in after successful reset.</p>
+      {{template "email_general_footer" .}}
+
+  auth_email_confirm_subject:
+    type: text/plain
+    meta:
+      short: Email confirmation subject
+    template: Confirm your email address
+
+  auth_email_confirm_content:
+    type: text/html
+    meta:
+      short: Email confirmation content
+    template: |-
+      {{template "email_general_header" .}}
+        <h2 style="color: #568ba2;text-align: center;">Confirm your email address</h2>
+        <p>Hello,</p>
+        <p>Follow <a href="{{ .URL }}" style="color:#568ba2;">this link</a> to confirm your email address.</p>
+        <p>You will be logged-in after successful confirmation.</p>
+      {{template "email_general_footer" .}}
+
+  auth_email_mfa_subject:
+    type: text/plain
+    meta:
+      short: MFA login code subject
+    template: Login code
+
+  auth_email_mfa_content:
+    type: text/html
+    meta:
+      short: MFA login code content
+    template: |-
+      {{template "email_general_header" .}}
+        <h2 style="color: #568ba2;text-align: center;">Your login code</h2>
+        <p>Hello,</p>
+        <p>Enter this code into your login form: <code>{{.Code}}</code></p>
+      {{template "email_general_footer" .}}
+
+  auth_email_user_invite_subject:
+    type: text/plain
+    meta:
+      short: User invite subject
+    template: Invitation to join our platform
+
+  auth_email_user_invite_content:
+    type: text/html
+    meta:
+      short: User invite content
+    template: |-
+      {{template "email_general_header" .}}
+        <h2 style="color: #568ba2;text-align: center;">Invitation to join our platform</h2>
+        <p>Hello,</p>
+        <p>To get started, please follow <a href="{{ .URL }}" style="color:#568ba2;">this link</a> to accept the invitation and set up your password</p>
+        <p>Once you accept the invitation, you will be able to logged in to your account.</p>
+      {{template "email_general_footer" .}}
+
+```
+
+
+
+## Overview
+
+This is a yaml file.
+
+This file contains 71 lines of yaml code.
+
+## Detailed Analysis
+
+No detailed analysis available.
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

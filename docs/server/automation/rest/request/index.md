@@ -1,0 +1,13 @@
+# Index: server/automation/rest/request
+
+## Contents
+
+### Files
+
+- [eventTypes.go](./eventTypes.go_docs.md)
+- [function.go](./function.go_docs.md)
+- [permissions.go](./permissions.go_docs.md)
+- [session.go](./session.go_docs.md)
+- [trigger.go](./trigger.go_docs.md)
+- [type.go](./type.go_docs.md)
+- [workflow.go](./workflow.go_docs.md)

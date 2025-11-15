@@ -1,0 +1,73 @@
+# node_sync.go
+
+## File Metadata
+- **Path**: `server/federation/types/node_sync.go`
+- **Size**: 787 bytes
+- **Language**: go
+- **Lines**: 39
+
+## Source Code
+
+```go
+package types
+
+import (
+	"time"
+
+	"github.com/cortezaproject/corteza/server/pkg/filter"
+)
+
+var (
+	NodeSyncTypeStructure = "sync_structure"
+	NodeSyncTypeData      = "sync_data"
+	NodeSyncStatusSuccess = "success"
+	NodeSyncStatusError   = "error"
+)
+
+type (
+	NodeSync struct {
+		NodeID     uint64 `json:"nodeID,string"`
+		ModuleID   uint64 `json:"moduleID,string"`
+		SyncStatus string `json:"syncStatus"`
+		SyncType   string `json:"syncType"`
+
+		TimeOfAction time.Time `json:"timeOfAction"`
+	}
+
+	NodeSyncFilter struct {
+		NodeID     uint64 `json:"nodeID"`
+		ModuleID   uint64 `json:"moduleID"`
+		SyncStatus string `json:"syncStatus"`
+		SyncType   string `json:"syncType"`
+
+		Query string `json:"name"`
+
+		Check func(*NodeSync) (bool, error) `json:"-"`
+
+		filter.Sorting
+		filter.Paging
+	}
+)
+
+```
+
+
+
+## Overview
+
+This is a go file.
+
+This file contains 39 lines of go code.
+
+## Detailed Analysis
+
+No detailed analysis available.
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

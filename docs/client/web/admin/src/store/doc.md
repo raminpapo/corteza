@@ -1,0 +1,16 @@
+# Documentation: client/web/admin/src/store
+
+## Purpose
+
+This folder contains files related to: store
+
+## Structure
+
+- **Subdirectories**: 1
+- **Files**: 1
+
+
+## Key Concepts
+
+Key concepts for client/web/admin/src/store are derived from the contained files.
+

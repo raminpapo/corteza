@@ -1,0 +1,90 @@
+# automation.sessions.yaml
+
+## File Metadata
+- **Path**: `locale/en/corteza-webapp-admin/automation.sessions.yaml`
+- **Size**: 1,173 bytes
+- **Language**: yaml
+- **Lines**: 56
+
+## Source Code
+
+```yaml
+editor:
+  info:
+    completedAt: Completed at
+    createdAt: Created at
+    createdBy: Created by - ID
+    createdByUserName: Created by - Name
+    delete: Delete
+    deletedAt: Deleted at
+    error: Error
+    eventType: Event type
+    id: ID
+    resourceType: Resource type
+    status: Status
+    title: Basic information
+    workflowID: WorkflowID
+    openWorkflow: Open workflow
+    cancel: Cancel session
+  title: Session
+list:
+  columns:
+    actions: ""
+    createdAt: Created At
+    eventType: Event type
+    sessionID: SessionID
+    state: State
+    status: Status
+    workflowID: WorkflowID
+  filterForm:
+    all:
+      label: All
+    completed:
+      label: Completed
+    excluded:
+      label: Without
+    exclusive:
+      label: Only
+    failed:
+      label: Failed
+    inProgress:
+      label: completed sessions
+    inclusive:
+      label: Including
+    prompted:
+      label: Prompted
+    sessions:
+      label: sessions
+    started:
+      label: Started
+    suspended:
+      label: Suspended
+    canceled:
+      label: Canceled
+  loading: Loading sessions
+  numFound: '{{count}} session found'
+  numFound_plural: '{{count}} sessions found'
+  title: Sessions
+
+```
+
+
+
+## Overview
+
+This is a yaml file.
+
+This file contains 56 lines of yaml code.
+
+## Detailed Analysis
+
+No detailed analysis available.
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

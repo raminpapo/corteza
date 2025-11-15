@@ -1,0 +1,57 @@
+# package.json
+
+## File Metadata
+- **Path**: `lib/eslint-lib/package.json`
+- **Size**: 746 bytes
+- **Language**: json
+- **Lines**: 23
+
+## Source Code
+
+```json
+{
+  "name": "eslint-config-corteza-lib",
+  "description": "Eslint config for corteza libs",
+  "version": "2023.9.1",
+  "license": "Apache-2.0",
+  "main": "./index.js",
+  "peerDependencies": {
+    "@typescript-eslint/eslint-plugin": "^2.11.0",
+    "@typescript-eslint/parser": "^2.11.0",
+    "@vue/cli-plugin-eslint": ">=3.10.0",
+    "@vue/eslint-config-standard": "5.1.0",
+    "eslint": "^6.7.2",
+    "eslint-config-standard": "^14.1.0",
+    "eslint-import-resolver-typescript": "^2.0.0",
+    "eslint-plugin-import": "^2.19.1",
+    "eslint-plugin-json": "^2.0.1",
+    "eslint-plugin-node": "11.0.0",
+    "eslint-plugin-promise": "^4.2.1",
+    "eslint-plugin-standard": "^4.0.1",
+    "eslint-plugin-vue": "6.1.2",
+    "typescript": "^3.7.4"
+  }
+}
+
+```
+
+
+
+## Overview
+
+This is a json file.
+
+This file contains 23 lines of json code.
+
+## Detailed Analysis
+
+No detailed analysis available.
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

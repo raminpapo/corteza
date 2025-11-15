@@ -1,0 +1,70 @@
+# mxgraph.scss
+
+## File Metadata
+- **Path**: `client/web/workflow/src/themes/corteza-base/mxgraph.scss`
+- **Size**: 703 bytes
+- **Language**: text
+- **Lines**: 36
+
+## Source Code
+
+```text
+div.mxRubberband {
+  visibility: visible;
+  position: absolute;
+  z-index: 9999;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #0000FF;
+  background: #0077FF;
+}
+
+img.mxToolbarMode {
+  cursor: pointer;
+  margin: 2px;
+}
+
+img.mxToolbarModeSelected {
+  cursor: pointer;
+  margin: 2px;
+}
+
+div.mxTooltip {
+  font-family: var(--font-family-base);
+  -webkit-box-shadow: 3px 3px 12px #C0C0C0;
+  -moz-box-shadow: 3px 3px 12px #C0C0C0;
+  box-shadow: 3px 3px 12px #C0C0C0;
+  background: var(--white);
+  border-style: solid;
+  border-width: 2px;
+  border-color: #A7D0E3;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  position: absolute;
+  cursor: default;
+  padding: 10px;
+  color: var(--dark);
+}
+
+```
+
+
+
+## Overview
+
+This is a text file.
+
+This file contains 36 lines of text code.
+
+## Detailed Analysis
+
+No detailed analysis available.
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

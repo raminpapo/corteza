@@ -1,0 +1,53 @@
+# Index: client/web/compose/src/components/PageBlocks
+
+## Contents
+
+### Subdirectories
+
+- [CalendarConfigurator/](./CalendarConfigurator/index.md)
+- [GeometryConfigurator/](./GeometryConfigurator/index.md)
+- [Metric/](./Metric/index.md)
+- [MetricConfigurator/](./MetricConfigurator/index.md)
+- [Navigation/](./Navigation/index.md)
+- [Nylas/](./Nylas/index.md)
+- [RecordList/](./RecordList/index.md)
+- [Report/](./Report/index.md)
+- [Shared/](./Shared/index.md)
+- [Wrap/](./Wrap/index.md)
+
+### Files
+
+- [AutomationBase.vue](./AutomationBase.vue_docs.md)
+- [AutomationConfigurator.vue](./AutomationConfigurator.vue_docs.md)
+- [C3.js](./C3.js_docs.md)
+- [CalendarBase.vue](./CalendarBase.vue_docs.md)
+- [ChartBase.vue](./ChartBase.vue_docs.md)
+- [ChartConfigurator.vue](./ChartConfigurator.vue_docs.md)
+- [CommentBase.vue](./CommentBase.vue_docs.md)
+- [CommentConfigurator.vue](./CommentConfigurator.vue_docs.md)
+- [Configurator.vue](./Configurator.vue_docs.md)
+- [ContentBase.vue](./ContentBase.vue_docs.md)
+- [ContentConfigurator.vue](./ContentConfigurator.vue_docs.md)
+- [FileBase.vue](./FileBase.vue_docs.md)
+- [FileConfigurator.vue](./FileConfigurator.vue_docs.md)
+- [GeometryBase.vue](./GeometryBase.vue_docs.md)
+- [IFrameBase.vue](./IFrameBase.vue_docs.md)
+- [IFrameConfigurator.vue](./IFrameConfigurator.vue_docs.md)
+- [MetricBase.vue](./MetricBase.vue_docs.md)
+- [ProgressBase.vue](./ProgressBase.vue_docs.md)
+- [ProgressConfigurator.vue](./ProgressConfigurator.vue_docs.md)
+- [RecordBase.vue](./RecordBase.vue_docs.md)
+- [RecordConfigurator.vue](./RecordConfigurator.vue_docs.md)
+- [RecordEditor.vue](./RecordEditor.vue_docs.md)
+- [RecordListBase.vue](./RecordListBase.vue_docs.md)
+- [RecordListConfigurator.vue](./RecordListConfigurator.vue_docs.md)
+- [RecordOrganizerBase.vue](./RecordOrganizerBase.vue_docs.md)
+- [RecordOrganizerConfigurator.vue](./RecordOrganizerConfigurator.vue_docs.md)
+- [RecordRevisionsBase.vue](./RecordRevisionsBase.vue_docs.md)
+- [RecordRevisionsConfigurator.vue](./RecordRevisionsConfigurator.vue_docs.md)
+- [SocialFeedBase.vue](./SocialFeedBase.vue_docs.md)
+- [SocialFeedConfigurator.vue](./SocialFeedConfigurator.vue_docs.md)
+- [TabsBase.vue](./TabsBase.vue_docs.md)
+- [TabsConfigurator.vue](./TabsConfigurator.vue_docs.md)
+- [base.vue](./base.vue_docs.md)
+- [index.js](./index.js_docs.md)

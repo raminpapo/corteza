@@ -1,0 +1,62 @@
+# settings_1.yaml
+
+## File Metadata
+- **Path**: `server/pkg/envoy/yaml/testdata/settings_1.yaml`
+- **Size**: 1,123 bytes
+- **Language**: yaml
+- **Lines**: 28
+
+## Source Code
+
+```yaml
+settings:
+  privacy.mask.email: true
+  privacy.mask.name: true
+
+  auth.mail.email-confirmation.subject.en: Confirm your email address
+  auth.mail.email-confirmation.body.en: |-
+    {{.EmailHeaderEn}}
+      <h2 style="color: #568ba2;text-align: center;">Confirm your email address</h2>
+      <p>Hello,</p>
+      <p>Follow <a href="{{ .URL }}" style="color:#568ba2;">this link</a> to confirm your email address.</p>
+      <p>You will be logged-in after successful confirmation.</p>
+    {{.EmailFooterEn}}
+
+  auth.mail.password-reset.subject.en: Reset your password
+  auth.mail.password-reset.body.en: |-
+    {{.EmailHeaderEn}}
+      <h2 style="color: #568ba2;text-align: center;">Reset your password</h2>
+      <p>Hello,</p>
+      <p>Follow <a href="{{ .URL }}" style="color:#568ba2;">this link</a> and reset your password.</p>
+      <p>You will be logged-in after successful reset.</p>
+    {{.EmailFooterEn}}
+
+  compose.ui.namespace-switcher.enabled: false
+  compose.record.attachments.max-size: 10
+  compose.record.attachments.mimetypes: []
+
+  compose.page.attachments.max-size: 10
+  compose.page.attachments.mimetypes: []
+
+```
+
+
+
+## Overview
+
+This is a yaml file.
+
+This file contains 28 lines of yaml code.
+
+## Detailed Analysis
+
+No detailed analysis available.
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

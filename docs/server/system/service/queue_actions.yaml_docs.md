@@ -1,0 +1,135 @@
+# queue_actions.yaml
+
+## File Metadata
+- **Path**: `server/system/service/queue_actions.yaml`
+- **Size**: 2,533 bytes
+- **Language**: yaml
+- **Lines**: 101
+
+## Source Code
+
+```yaml
+# List of loggable service actions
+
+resource: system:queue
+service: queue
+
+# Default sensitivity for actions
+defaultActionSeverity: notice
+
+# default severity for errors
+defaultErrorSeverity: error
+
+import:
+  - github.com/cortezaproject/corteza/server/system/types
+
+props:
+  - name: queue
+    type: "*types.Queue"
+    fields: [ queue, ID ]
+  - name: new
+    type: "*types.Queue"
+    fields: [ queue, consumer, ID ]
+  - name: update
+    type: "*types.Queue"
+    fields: [ queue, consumer, ID ]
+  - name: search
+    type: "*types.QueueFilter"
+    fields: [ ]
+
+actions:
+  - action: search
+    log: "searched for queues"
+    severity: info
+
+  - action: lookup
+    log: "looked-up for a {{queue}}"
+    severity: info
+
+  - action: create
+    log: "created {{queue}}"
+
+  - action: update
+    log: "updated {{queue}}"
+
+  - action: delete
+    log: "deleted {{queue}}"
+
+  - action: undelete
+    log: "undeleted {{queue}}"
+
+errors:
+  - error: notFound
+    message: "queue not found"
+    severity: warning
+
+  - error: invalidID
+    message: "invalid ID"
+    severity: warning
+
+  - error: invalidConsumer
+    message: "invalid consumer"
+    severity: warning
+
+  - error: staleData
+    message: "stale data"
+    severity: warning
+
+  - error: alreadyExists
+    message: "queue by that name already exists"
+    severity: warning
+
+  - error: notAllowedToCreate
+    message: "not allowed to create a queue"
+    log: "failed to create a queue; insufficient permissions"
+
+  - error: notAllowedToRead
+    message: "not allowed to read this queue"
+    log: "failed to read {{queue.queue}}; insufficient permissions"
+
+  - error: notAllowedToSearch
+    message: "not allowed to search or list queues"
+    log: "failed to search or list; insufficient permissions"
+
+  - error: notAllowedToUpdate
+    message: "not allowed to update this queue"
+    log: "failed to update {{queue.queue}}; insufficient permissions"
+
+  - error: notAllowedToDelete
+    message: "not allowed to delete this queue"
+    log: "failed to delete {{queue.queue}}; insufficient permissions"
+
+  - error: notAllowedToUndelete
+    message: "not allowed to undelete this queue"
+    log: "failed to undelete {{queue.queue}}; insufficient permissions"
+
+  - error: notAllowedToWriteTo
+    message: "not allowed to add messages to this queue"
+    log: "failed to add message to {{queue.queue}}; insufficient permissions"
+
+  - error: notAllowedToReadFrom
+    message: "not allowed to read messages from this queue"
+    log: "failed to read message from {{queue.queue}}; insufficient permissions"
+
+```
+
+
+
+## Overview
+
+List of loggable service actions
+
+This file contains 101 lines of yaml code.
+
+## Detailed Analysis
+
+No detailed analysis available.
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

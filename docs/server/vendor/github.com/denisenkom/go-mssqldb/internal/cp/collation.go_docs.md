@@ -1,0 +1,56 @@
+# collation.go
+
+## File Metadata
+- **Path**: `server/vendor/github.com/denisenkom/go-mssqldb/internal/cp/collation.go`
+- **Size**: 388 bytes
+- **Language**: go
+- **Lines**: 20
+
+## Source Code
+
+```go
+package cp
+
+// http://msdn.microsoft.com/en-us/library/dd340437.aspx
+
+type Collation struct {
+	LcidAndFlags uint32
+	SortId       uint8
+}
+
+func (c Collation) getLcid() uint32 {
+	return c.LcidAndFlags & 0x000fffff
+}
+
+func (c Collation) getFlags() uint32 {
+	return (c.LcidAndFlags & 0x0ff00000) >> 20
+}
+
+func (c Collation) getVersion() uint32 {
+	return (c.LcidAndFlags & 0xf0000000) >> 28
+}
+
+```
+
+
+
+## Overview
+
+http://msdn.microsoft.com/en-us/library/dd340437.aspx
+
+This file contains 20 lines of go code.
+
+## Detailed Analysis
+
+**Types**: Collation
+
+**Functions**: getLcid, getFlags, getVersion
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

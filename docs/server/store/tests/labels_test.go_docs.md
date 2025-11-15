@@ -1,0 +1,87 @@
+# labels_test.go
+
+## File Metadata
+- **Path**: `server/store/tests/labels_test.go`
+- **Size**: 1,186 bytes
+- **Language**: go
+- **Lines**: 53
+
+## Source Code
+
+```go
+package tests
+
+import (
+	"context"
+	"testing"
+
+	"github.com/cortezaproject/corteza/server/pkg/label/types"
+	"github.com/cortezaproject/corteza/server/pkg/logger"
+	"github.com/cortezaproject/corteza/server/store"
+	_ "github.com/joho/godotenv/autoload"
+	"github.com/stretchr/testify/require"
+)
+
+func testLabels(t *testing.T, s store.Labels) {
+	var (
+		ctx = context.Background()
+	)
+
+	ctx = logger.ContextWithValue(ctx, logger.MakeDebugLogger())
+
+	t.Run("create", func(t *testing.T) {
+		req := require.New(t)
+		req.NoError(s.TruncateLabels(ctx))
+		req.NoError(s.CreateLabel(ctx, &types.Label{
+			Kind:       "kind",
+			ResourceID: 1,
+			Name:       "lname",
+			Value:      "lvalue",
+		}))
+	})
+
+	t.Run("update", func(t *testing.T) {
+		req := require.New(t)
+		req.NoError(s.TruncateLabels(ctx))
+		req.NoError(s.UpdateLabel(ctx, &types.Label{
+			Kind:       "kind",
+			ResourceID: 1,
+			Name:       "lname",
+			Value:      "lvalue",
+		}))
+	})
+
+	t.Run("upsert", func(t *testing.T) {
+		req := require.New(t)
+		req.NoError(s.TruncateLabels(ctx))
+		req.NoError(s.UpsertLabel(ctx, &types.Label{
+			Kind:       "kind",
+			ResourceID: 1,
+			Name:       "lname",
+			Value:      "lvalue",
+		}))
+	})
+}
+
+```
+
+
+
+## Overview
+
+This is a go file.
+
+This file contains 53 lines of go code.
+
+## Detailed Analysis
+
+**Functions**: testLabels
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

@@ -1,0 +1,134 @@
+# syncer_uri.go
+
+## File Metadata
+- **Path**: `server/federation/types/syncer_uri.go`
+- **Size**: 1,849 bytes
+- **Language**: go
+- **Lines**: 100
+
+## Source Code
+
+```go
+package types
+
+import (
+	"fmt"
+	"net/url"
+	"strconv"
+	"strings"
+	"time"
+)
+
+// SyncerURI serves as a default struct for handling url queues
+// for fetcher
+type (
+	SyncerURI struct {
+		Limit    int
+		LastSync *time.Time
+		Path     string
+		BaseURL  string
+		NextPage string
+		LastPage string
+	}
+)
+
+// Does the transformation to string, does not
+// url encode page cursor, since it needs to be base64
+// encoded
+func (s *SyncerURI) String() (string, error) {
+	var query []string
+
+	// using query instead of url.Values
+	// because pageCursor should not be url encoded
+	query = append(query, fmt.Sprintf("limit=%d", s.Limit))
+
+	if s.NextPage != "" {
+		query = append(query, fmt.Sprintf("pageCursor=%s", s.NextPage))
+	} else if s.LastPage != "" {
+		query = append(query, fmt.Sprintf("pageCursor=%s", s.LastPage))
+	}
+
+	if s.LastSync != nil {
+		query = append(query, fmt.Sprintf("lastSync=%d", s.LastSync.Unix()))
+	}
+
+	return fmt.Sprintf("%s%s?%s", s.BaseURL, s.Path, strings.Join(query[:], "&")), nil
+}
+
+// Parse the uri to the struct
+func (s *SyncerURI) Parse(uri string) error {
+	u, err := url.Parse(uri)
+
+	if err != nil {
+		return err
+	}
+
+	var limit int
+	l := u.Query().Get("limit")
+
+	if l != "" {
+		if limit, err = strconv.Atoi(l); err != nil {
+			return err
+		}
+	}
+
+	s.Path = u.Path
+	s.Limit = limit
+
+	if u.Host != "" {
+		s.BaseURL = fmt.Sprintf("%s://%s", u.Scheme, u.Host)
+	}
+
+	ls := u.Query().Get("lastSync")
+
+	if ls != "" {
+		parsed, err := parseLastSync(ls)
+
+		if err != nil {
+			return err
+		}
+
+		s.LastSync = parsed
+	}
+
+	return nil
+}
+
+func parseLastSync(lastSync string) (*time.Time, error) {
+	if i, err := strconv.ParseInt(lastSync, 10, 64); err == nil {
+		t := time.Unix(i, 0)
+		return &t, nil
+	}
+
+	// try different format if above fails
+	t, err := time.Parse(time.RFC3339, lastSync)
+
+	if err != nil {
+		return nil, err
+	}
+
+	return &t, nil
+}
+
+```
+
+
+
+## Overview
+
+This is a go file.
+
+This file contains 100 lines of go code.
+
+## Detailed Analysis
+
+**Functions**: String, Parse, parseLastSync
+
+## Related Files
+
+- Test: [syncer_uri_test.go](./syncer_uri_test.go_docs.md)
+
+## Usage & Examples
+
+No usage examples found in source.
+

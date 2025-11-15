@@ -1,0 +1,16 @@
+{
+  "generator_version": "1.0.0",
+  "generated_at": "2025-11-15T20:44:13.821336",
+  "repo_source": "http://local_proxy@127.0.0.1:21801/git/raminpapo/corteza",
+  "repo_fingerprint": "256f0573c7bb7790ad2ac2b0b77874290c0f7d86",
+  "files_scanned": 8605,
+  "docs_created": 21587,
+  "bytes_written": 129788681,
+  "file_counts": {
+    "text_files": 8349,
+    "binary_files": 256,
+    "large_files": 0
+  },
+  "errors": 0,
+  "skipped_files": 0
+}

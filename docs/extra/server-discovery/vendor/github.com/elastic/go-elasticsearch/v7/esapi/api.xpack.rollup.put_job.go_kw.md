@@ -1,0 +1,12 @@
+# Keywords: api.xpack.rollup.put_job.go
+
+## Extracted Keywords
+
+### `newRollupPutJobFunc`
+- **Type**: function
+- **File**: [extra/server-discovery/vendor/github.com/elastic/go-elasticsearch/v7/esapi/api.xpack.rollup.put_job.go](./api.xpack.rollup.put_job.go_docs.md)
+
+### `RollupPutJobRequest`
+- **Type**: struct
+- **File**: [extra/server-discovery/vendor/github.com/elastic/go-elasticsearch/v7/esapi/api.xpack.rollup.put_job.go](./api.xpack.rollup.put_job.go_docs.md)
+

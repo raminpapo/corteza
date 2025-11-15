@@ -1,0 +1,53 @@
+# Index: server/compose/service
+
+## Contents
+
+### Subdirectories
+
+- [event/](./event/index.md)
+- [values/](./values/index.md)
+
+### Files
+
+- [access_control.gen.go](./access_control.gen.go_docs.md)
+- [access_control.gen_test.go](./access_control.gen_test.go_docs.md)
+- [access_control_actions.gen.go](./access_control_actions.gen.go_docs.md)
+- [access_control_actions.yaml](./access_control_actions.yaml_docs.md)
+- [attachment.go](./attachment.go_docs.md)
+- [attachment_actions.gen.go](./attachment_actions.gen.go_docs.md)
+- [attachment_actions.yaml](./attachment_actions.yaml_docs.md)
+- [chart.go](./chart.go_docs.md)
+- [chart_actions.gen.go](./chart_actions.gen.go_docs.md)
+- [chart_actions.yaml](./chart_actions.yaml_docs.md)
+- [chart_test.go](./chart_test.go_docs.md)
+- [dal_interfaces.go](./dal_interfaces.go_docs.md)
+- [data_privacy.go](./data_privacy.go_docs.md)
+- [helpers_test.go](./helpers_test.go_docs.md)
+- [import_session.go](./import_session.go_docs.md)
+- [locale.gen.go](./locale.gen.go_docs.md)
+- [locale.go](./locale.go_docs.md)
+- [main_test.go](./main_test.go_docs.md)
+- [module.go](./module.go_docs.md)
+- [module_actions.gen.go](./module_actions.gen.go_docs.md)
+- [module_actions.yaml](./module_actions.yaml_docs.md)
+- [module_test.go](./module_test.go_docs.md)
+- [namespace.go](./namespace.go_docs.md)
+- [namespace_actions.gen.go](./namespace_actions.gen.go_docs.md)
+- [namespace_actions.yaml](./namespace_actions.yaml_docs.md)
+- [notification.go](./notification.go_docs.md)
+- [notifications_actions.gen.go](./notifications_actions.gen.go_docs.md)
+- [notifications_actions.yaml](./notifications_actions.yaml_docs.md)
+- [page.go](./page.go_docs.md)
+- [page_actions.gen.go](./page_actions.gen.go_docs.md)
+- [page_actions.yaml](./page_actions.yaml_docs.md)
+- [page_layout.go](./page_layout.go_docs.md)
+- [page_layout_actions.gen.go](./page_layout_actions.gen.go_docs.md)
+- [page_layout_actions.yaml](./page_layout_actions.yaml_docs.md)
+- [page_test.go](./page_test.go_docs.md)
+- [record.go](./record.go_docs.md)
+- [record_actions.gen.go](./record_actions.gen.go_docs.md)
+- [record_actions.yaml](./record_actions.yaml_docs.md)
+- [record_revisions.go](./record_revisions.go_docs.md)
+- [record_revisions_test.go](./record_revisions_test.go_docs.md)
+- [record_test.go](./record_test.go_docs.md)
+- [service.go](./service.go_docs.md)

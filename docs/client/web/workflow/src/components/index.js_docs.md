@@ -1,0 +1,47 @@
+# index.js
+
+## File Metadata
+- **Path**: `client/web/workflow/src/components/index.js`
+- **Size**: 587 bytes
+- **Language**: javascript
+- **Lines**: 13
+
+## Source Code
+
+```javascript
+import Vue from 'vue'
+import { FontAwesomeIcon, FontAwesomeLayers } from '@fortawesome/vue-fontawesome'
+import './faIcons'
+import PortalVue from 'portal-vue'
+import { components } from '@cortezaproject/corteza-vue'
+
+Vue.use(PortalVue)
+Vue.component('font-awesome-icon', FontAwesomeIcon)
+Vue.component('font-awesome-layers', FontAwesomeLayers)
+Vue.component('c-permissions-button', components.CPermissionsButton)
+Vue.component('c-input-confirm', components.CInputConfirm)
+Vue.component('c-button-submit', components.CButtonSubmit)
+Vue.component('c-input-select', components.CInputSelect)
+
+```
+
+
+
+## Overview
+
+This is a javascript file.
+
+This file contains 13 lines of javascript code.
+
+## Detailed Analysis
+
+No detailed analysis available.
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

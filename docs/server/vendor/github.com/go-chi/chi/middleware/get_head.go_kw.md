@@ -1,0 +1,8 @@
+# Keywords: get_head.go
+
+## Extracted Keywords
+
+### `GetHead`
+- **Type**: function
+- **File**: [server/vendor/github.com/go-chi/chi/middleware/get_head.go](./get_head.go_docs.md)
+

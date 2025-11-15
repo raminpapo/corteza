@@ -1,0 +1,217 @@
+# faIcons.js
+
+## File Metadata
+- **Path**: `client/web/compose/src/components/faIcons.js`
+- **Size**: 2,687 bytes
+- **Language**: javascript
+- **Lines**: 183
+
+## Source Code
+
+```javascript
+import { library } from '@fortawesome/fontawesome-svg-core'
+import {
+  faSort,
+  faSortUp,
+  faSortDown,
+  faWrench,
+  faGripVertical,
+  faDownload,
+  faFileExport,
+  faSearch,
+  faSearchPlus,
+  faBars,
+  faCloudDownloadAlt,
+  faTimes,
+  faCheck,
+  faBold,
+  faItalic,
+  faUnderline,
+  faStrikethrough,
+  faQuoteRight,
+  faCode,
+  faListUl,
+  faListOl,
+  faOutdent,
+  faIndent,
+  faAlignLeft,
+  faAlignCenter,
+  faAlignRight,
+  faAlignJustify,
+  faLink,
+  faRemoveFormat,
+  faTasks,
+  faParagraph,
+  faTrashRestore,
+  faChevronUp,
+  faChevronDown,
+  faChevronLeft,
+  faChevronRight,
+  faShareAlt,
+  faExternalLinkAlt,
+  faAngleUp,
+  faAngleDown,
+  faAngleLeft,
+  faAngleRight,
+  faAngleDoubleLeft,
+  faAngleDoubleRight,
+  faEllipsisH,
+  faEyeSlash,
+  faArrowRight,
+  faFilter,
+  faUserCog,
+  faGripHorizontal,
+  faCogs,
+  faPen,
+  faThumbtack,
+  faPlus,
+  faColumns,
+  faSearchLocation,
+  faMapMarkedAlt,
+  faKey,
+  faQuestion,
+  faSync,
+  faExclamationTriangle,
+  faExclamationCircle,
+  faEllipsisV,
+  faLocationArrow,
+  faTools,
+  faTable,
+} from '@fortawesome/free-solid-svg-icons'
+
+import {
+  faEye,
+  faFileAlt,
+  faFileWord,
+  faFilePdf,
+  faFilePowerpoint,
+  faFileArchive,
+  faFileExcel,
+  faFileVideo,
+  faFileImage,
+  faEdit,
+  faTrashAlt,
+  faBell,
+  faClock,
+  faSquare,
+  faClone,
+  faCopy,
+  faPlusSquare,
+  faEnvelope,
+  faQuestionCircle,
+  faSave,
+  faUser,
+} from '@fortawesome/free-regular-svg-icons'
+
+library.add(
+  faSort,
+  faSortUp,
+  faSortDown,
+  faWrench,
+  faGripVertical,
+  faDownload,
+  faFileAlt,
+  faFileWord,
+  faFilePdf,
+  faFilePowerpoint,
+  faFileArchive,
+  faFileExcel,
+  faFileVideo,
+  faFileImage,
+  faFileExport,
+  faEdit,
+  faTrashAlt,
+  faSearch,
+  faSearchPlus,
+  faBars,
+  faCloudDownloadAlt,
+  faTimes,
+  faCheck,
+  faBell,
+  faClock,
+  faSquare,
+  faBold,
+  faItalic,
+  faUnderline,
+  faStrikethrough,
+  faQuoteRight,
+  faCode,
+  faListUl,
+  faListOl,
+  faOutdent,
+  faIndent,
+  faAlignLeft,
+  faAlignCenter,
+  faAlignRight,
+  faAlignJustify,
+  faLink,
+  faRemoveFormat,
+  faTasks,
+  faParagraph,
+  faClone,
+  faCopy,
+  faPlusSquare,
+  faTrashRestore,
+  faChevronUp,
+  faChevronDown,
+  faChevronLeft,
+  faChevronRight,
+  faShareAlt,
+  faEnvelope,
+  faAngleUp,
+  faAngleDown,
+  faAngleLeft,
+  faAngleRight,
+  faExternalLinkAlt,
+  faAngleDoubleLeft,
+  faAngleDoubleRight,
+  faEllipsisH,
+  faEyeSlash,
+  faArrowRight,
+  faUserCog,
+  faQuestionCircle,
+  faFilter,
+  faSave,
+  faGripHorizontal,
+  faUser,
+  faCogs,
+  faPen,
+  faThumbtack,
+  faEye,
+  faPlus,
+  faColumns,
+  faSearchLocation,
+  faMapMarkedAlt,
+  faKey,
+  faQuestion,
+  faExclamationTriangle,
+  faSync,
+  faEllipsisV,
+  faLocationArrow,
+  faTools,
+  faExclamationCircle,
+  faTable,
+)
+
+```
+
+
+
+## Overview
+
+This is a javascript file.
+
+This file contains 183 lines of javascript code.
+
+## Detailed Analysis
+
+No detailed analysis available.
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

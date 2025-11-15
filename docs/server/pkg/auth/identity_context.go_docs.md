@@ -1,0 +1,66 @@
+# identity_context.go
+
+## File Metadata
+- **Path**: `server/pkg/auth/identity_context.go`
+- **Size**: 752 bytes
+- **Language**: go
+- **Lines**: 32
+
+## Source Code
+
+```go
+package auth
+
+import (
+	"context"
+)
+
+type (
+	identityCtxKey struct{}
+)
+
+func SetIdentityToContext(ctx context.Context, identity Identifiable) context.Context {
+	return context.WithValue(ctx, identityCtxKey{}, identity)
+}
+
+// GetIdentityFromContext always returns identity, either valid or anonymous
+//
+// For anonymous user, it auto appends all anonymous defined on the system
+func GetIdentityFromContext(ctx context.Context) Identifiable {
+	if i := GetIdentityFromContextWithKey(ctx, identityCtxKey{}); i != nil && i.Valid() {
+		return i
+	} else {
+		return Anonymous()
+	}
+}
+
+func GetIdentityFromContextWithKey(ctx context.Context, key interface{}) Identifiable {
+	if i, ok := ctx.Value(key).(Identifiable); ok {
+		return i
+	} else {
+		return nil
+	}
+}
+
+```
+
+
+
+## Overview
+
+This is a go file.
+
+This file contains 32 lines of go code.
+
+## Detailed Analysis
+
+**Functions**: SetIdentityToContext, GetIdentityFromContext, GetIdentityFromContextWithKey
+
+## Related Files
+
+No related files found.
+
+## Usage & Examples
+
+No usage examples found in source.
+

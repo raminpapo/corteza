@@ -1,0 +1,16 @@
+# Keywords: url_format.go
+
+## Extracted Keywords
+
+### `routes`
+- **Type**: function
+- **File**: [server/vendor/github.com/go-chi/chi/middleware/url_format.go](./url_format.go_docs.md)
+
+### `ListArticles`
+- **Type**: function
+- **File**: [server/vendor/github.com/go-chi/chi/middleware/url_format.go](./url_format.go_docs.md)
+
+### `URLFormat`
+- **Type**: function
+- **File**: [server/vendor/github.com/go-chi/chi/middleware/url_format.go](./url_format.go_docs.md)
+

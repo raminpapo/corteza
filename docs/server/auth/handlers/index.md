@@ -1,0 +1,38 @@
+# Index: server/auth/handlers
+
+## Contents
+
+### Files
+
+- [handle_authorized-clients.go](./handle_authorized-clients.go_docs.md)
+- [handle_change-password.go](./handle_change-password.go_docs.md)
+- [handle_change-password_test.go](./handle_change-password_test.go_docs.md)
+- [handle_create-password.go](./handle_create-password.go_docs.md)
+- [handle_create-password_test.go](./handle_create-password_test.go_docs.md)
+- [handle_dev.go](./handle_dev.go_docs.md)
+- [handle_external.go](./handle_external.go_docs.md)
+- [handle_invite.go](./handle_invite.go_docs.md)
+- [handle_login.go](./handle_login.go_docs.md)
+- [handle_login_test.go](./handle_login_test.go_docs.md)
+- [handle_logout.go](./handle_logout.go_docs.md)
+- [handle_logout_test.go](./handle_logout_test.go_docs.md)
+- [handle_mfa.go](./handle_mfa.go_docs.md)
+- [handle_mfa_test.go](./handle_mfa_test.go_docs.md)
+- [handle_mfa_totp.go](./handle_mfa_totp.go_docs.md)
+- [handle_oauth2.go](./handle_oauth2.go_docs.md)
+- [handle_oauth2_test.go](./handle_oauth2_test.go_docs.md)
+- [handle_password-reset.go](./handle_password-reset.go_docs.md)
+- [handle_password-reset_test.go](./handle_password-reset_test.go_docs.md)
+- [handle_profile.go](./handle_profile.go_docs.md)
+- [handle_profile_test.go](./handle_profile_test.go_docs.md)
+- [handle_saml.go](./handle_saml.go_docs.md)
+- [handle_security.go](./handle_security.go_docs.md)
+- [handle_security_test.go](./handle_security_test.go_docs.md)
+- [handle_sessions.go](./handle_sessions.go_docs.md)
+- [handle_signup.go](./handle_signup.go_docs.md)
+- [handle_signup_test.go](./handle_signup_test.go_docs.md)
+- [handler.go](./handler.go_docs.md)
+- [links.go](./links.go_docs.md)
+- [links_test.go](./links_test.go_docs.md)
+- [mock_test.go](./mock_test.go_docs.md)
+- [routes.go](./routes.go_docs.md)
